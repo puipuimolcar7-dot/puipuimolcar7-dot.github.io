@@ -1,0 +1,6 @@
+body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 20px 60px; line-height: 1.8; color: #1d1f24; background: #f6f7f9; }
+h1 { font-size: 22px; }
+h2 { font-size: 17px; margin-top: 32px; border-left: 4px solid #e10600; padding-left: 10px; }
+p, li { font-size: 14px; }
+.updated { color: #6b7180; font-size: 13px; }
+a { color: #c00500; }
